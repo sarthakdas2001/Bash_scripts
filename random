@@ -1,0 +1,11 @@
+#!/bin/bash
+
+echo "tor baba bokachoda"
+
+#this is a comment
+
+<<comment
+ddscsdcsdcdscdscsd
+dscdscsdcsdccddc ... comments
+comment
+
